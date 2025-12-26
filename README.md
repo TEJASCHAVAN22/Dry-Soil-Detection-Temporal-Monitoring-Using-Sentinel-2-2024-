@@ -1,0 +1,1 @@
+# Dry-Soil-Detection-Temporal-Monitoring-Using-Sentinel-2-2024-
